@@ -30,6 +30,7 @@ El sistema se fundamenta en el **aprendizaje híbrido**, donde el entorno digita
 
 ## 📁 Estructura del Proyecto
 
+```txt
 /Webquest
 ├── /docs
 │ ├── /codes
@@ -56,7 +57,7 @@ El sistema se fundamenta en el **aprendizaje híbrido**, donde el entorno digita
 ├── .gitignore # Archivos ignorados por Git
 ├── config.json # Configuración del sistema
 └── LICENSE.md # Licencia del proyecto
-
+```
 
 ---
 
@@ -64,7 +65,7 @@ El sistema se fundamenta en el **aprendizaje híbrido**, donde el entorno digita
 
 **Jerarquía académica (versión 2.2):**
 
-```
+``` txt
 Momento pedagógico (1er, 2do, 3er momento)
         └── Proyecto de Aula (título, fechas, grado, sección, año escolar)
                 └── Asignatura (unidad temática del PA)
